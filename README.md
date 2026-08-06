@@ -52,7 +52,7 @@ This project is split into two parts: the `client` (frontend) and the `server` (
 
 ## Screenshot
 
-
+![alt text](image.png)
 
 ## Tech Stack
 
